@@ -8,15 +8,19 @@ A local LLM runs on your own hardware, so there is no per-use cost and your data
 
 ## What is inside
 
-- `01-what-each-means.md` plain definitions.
-- `02-cost.md` the fixed-versus-variable cost picture.
-- `03-privacy-and-control.md` where your data goes and what you control.
-- `04-capability-and-effort.md` model quality versus setup burden.
-- `05-when-each-fits.md` matching the choice to the workload.
+- [01-what-each-means.md](01-what-each-means.md) plain definitions.
+- [02-cost.md](02-cost.md) the fixed-versus-variable cost picture.
+- [03-privacy-and-control.md](03-privacy-and-control.md) where your data goes and what you control.
+- [04-capability-and-effort.md](04-capability-and-effort.md) model quality versus setup burden.
+- [05-when-each-fits.md](05-when-each-fits.md) matching the choice to the workload.
 
 ## The honest framing
 
 Neither option is universally better. Local trades capability and setup effort for zero marginal cost and full privacy. API trades per-use cost and data sharing for top capability and no maintenance. This reference lays out the tradeoff so you can match it to the actual job.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
